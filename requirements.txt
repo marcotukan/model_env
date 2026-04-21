@@ -1,0 +1,28 @@
+# core
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+
+# metrics / ML (ligero)
+scikit-learn==1.5.1
+
+# time series / econometrics (MUY recomendado para Chow-Lin avanzado)
+statsmodels==0.14.2
+
+# snowflake
+snowflake-connector-python==3.10.1
+snowflake-sqlalchemy==1.5.1
+
+# utils
+python-dotenv==1.0.1
+tqdm==4.66.4
+
+# parallel / serialization
+joblib==1.4.2
+
+# notebooks / debugging
+ipykernel==6.29.5
+jupyter==1.0.0
+
+# opcional (logging bonito)
+loguru==0.7.2
